@@ -1,1 +1,1 @@
-End of Wiki
+End of page
