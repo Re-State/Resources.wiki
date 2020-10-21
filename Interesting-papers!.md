@@ -15,7 +15,7 @@ https://www.biorxiv.org/content/10.1101/836619v1.abstract
 Highlights:
 - Cam-CAN data used to see which factors could explain ageing effects on BOLD signal variability or resting state fluctuation amplitude (RSFA)
 - controlling for cardiovascular and neurovascular estimates alone, the residual variance in RSFA across individuals was significantly associated with age
--- Cardiovascular factors: White matter hyperintensities from fluid-attenuated inversion recovery (FLAIR), heart rate variability from ECG, blood pressure, and BMI
--- Neurovascular function: cerebral blood flow from arterial spin labelling acquisition
+- Cardiovascular factors: White matter hyperintensities from fluid-attenuated inversion recovery (FLAIR), heart rate variability from ECG, blood pressure, and BMI
+- Neurovascular function: cerebral blood flow from arterial spin labelling acquisition
 - when controlling for both cardiovascular and neurovascular estimates together, the variance in RSFA was no longer associated with age
 - Grey matter volumes did not explain age-differences in RSFA, after controlling for cardiovascular health
