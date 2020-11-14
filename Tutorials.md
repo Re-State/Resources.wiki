@@ -17,4 +17,6 @@ Link: https://www.youtube.com/playlist?list=PLIQIswOrUH6_DWy5mJlSfj6AWY0y9iUce
 
 **How to use fMRIPrep**
 FMRIPrep is a software package that uses standardized processing on bids compliant fMRI data. This pipeline uses tools from different fMRI pipeline packages such as AFNI, FSL, FreeSurfer and Nipype to perform specific preprocessing steps rather than being limited to a single software package.
-https://www.youtube.com/watch?v=J0npRWV2zTY&list=PLIQIswOrUH6_szyxn9Fy-2cxd3vjlklde
+
+Videotutorial:https://www.youtube.com/watch?v=J0npRWV2zTY&list=PLIQIswOrUH6_szyxn9Fy-2cxd3vjlklde
+Book: https://andysbrainbook.readthedocs.io/en/latest/OpenScience/OS/fMRIPrep_Demo.html
